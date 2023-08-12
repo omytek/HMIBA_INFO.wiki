@@ -1,1 +1,0 @@
-Hybrid Mirrored & Interlocking Bolting Arrangement
