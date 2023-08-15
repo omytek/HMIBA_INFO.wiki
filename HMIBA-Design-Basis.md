@@ -1,7 +1,8 @@
 _**HMIBA**_ is not a static bolting arrangement. But well defined highly customizable and scalable design process that aims to assist designers to develop custom patterns according to their project needs.`													
 								
 #
-_**HMIBA**_ _design methodology _is defined below:
+_**HMIBA**_ _design methodology _:
+==================================  
 							
 **Step 1: Development of Base Components**
 						
