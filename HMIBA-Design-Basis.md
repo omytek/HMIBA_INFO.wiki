@@ -7,8 +7,8 @@ _**HMIBA**_ _design methodology _is defined below:
 						
 &nbsp;&nbsp;&nbsp;1.1 _**HMIBA**_ _Design Parameters Table_ 						
 &nbsp;&nbsp;&nbsp;This table is the design core where 2 design parameter types are defined:							
-&nbsp;&nbsp;&nbsp;The 1st type are parameters that requires designer to input.							
-&nbsp;&nbsp;&nbsp;The 2nd type are remaining parameters calculated through predefined HMIBA formulas that uses designer input parameter(1st type).							
+&nbsp;&nbsp;&nbsp;The 1st type are parameters that requires designer to input.					
+&nbsp;&nbsp;&nbsp;The 2nd type are remaining parameters calculated through predefined HMIBA formulas that uses designer input parameter(1st type).
 								
 &nbsp;&nbsp;&nbsp;1.2 _**HMIBA**_ _Base Pattern Sketch_							
 &nbsp;&nbsp;&nbsp;_**HMIBA**_ _Base Pattern Sketches_ are predefined sketch constructed using aliasing variables whose values are linked to directly to HMIBA design Parameters Table.
