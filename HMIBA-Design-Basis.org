@@ -1,15 +1,15 @@
-_**HMIBA**_ is not a static bolting arrangement. But well defined highly customizable and scalable design process that aims to assist designers to develop custom patterns according to their project needs.								
+/*HMIBA*/ is not a static bolting arrangement. But well defined highly customizable and scalable design process that aims to assist designers to develop custom patterns according to their project needs.								
 								
-_**HMIBA**_ _design methodology_ is defined below:								
+/*HMIBA*/ /design methodology/ is defined below:								
 # 								
 1. Development of Base Components
 						
->> _**HMIBA**_ _Design Parameters Table_ (lets have a look)							
+a) _**HMIBA**_ /Design Parameters Table/ 						
 This table is the design core where 2 design parameter types are defined:							
 The 1st type are parameters that requires designer to input.							
 The 2nd type are remaining parameters calculated through predefined HMIBA formula that uses designer input parameter(1st type).							
 								
->> _**HMIBA**_ _Base Pattern Sketch_							
+b) /*HMIBA*// Base Pattern Sketch/							
 _**HMIBA**_ base pattern are predefine sketch constructed using aliasing variables whose values are linked to directly to HMIBA design Parameters Table	
 No hard coded constant values are used in constructing the base pattern	sketch				
 				
