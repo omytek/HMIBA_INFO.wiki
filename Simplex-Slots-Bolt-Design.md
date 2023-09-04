@@ -13,5 +13,5 @@ Using larger slots and bolts also does not directly translate to more secure bol
 
 Equipment is normally smaller than the frame and therefore uses smaller mounting holes that matches their size. 
 Simplex Slots Large bolts will not fit into equipment and smaller equipment bolts will fall off from the frame slots. 
-The common solution to this mismatch difficulty is the using uneconomical adaptor brackets and accessories which often increases cost, construction time, inventory and complexity.
+The common solution to this mismatch difficulty is by using uneconomical adaptor brackets and accessories which often increases cost, construction time, inventory and complexity.
  
