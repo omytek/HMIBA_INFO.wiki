@@ -11,5 +11,7 @@ Larger than necessary bolt size holes reduce the stiffness frame assembly.
 
 Using larger slots and bolts also does not directly translate to more secure bolting because it's over reliance on bolting friction to hold everything together. In cases of loosen bolts due to vibration over time or poor workmanship, the risk of bolt sliding along single size slots have more pronounce consequence.
 
-Equipment is normally smaller than the frame and therefore uses smaller mounting holes that matches their size.  Large bolts of frame Simplex Slots will not fit into equipment and smaller equipment bolts will fall off from the frame slots. The common solution to this mismatch difficulty is the using uneconomical adaptor brackets and accessories which often increases cost, construction time, inventory and complexity.
+Equipment is normally smaller than the frame and therefore uses smaller mounting holes that matches their size. 
+Simplex Slots Large bolts will not fit into equipment and smaller equipment bolts will fall off from the frame slots. 
+The common solution to this mismatch difficulty is the using uneconomical adaptor brackets and accessories which often increases cost, construction time, inventory and complexity.
  
