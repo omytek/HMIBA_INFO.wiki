@@ -3,6 +3,8 @@ Although prefab slots are widely use in industrial constructors, but majority of
 Engineering conservativeness of relying on simplex bolting have hindered potential added values of prefab slotted holes method. HMIBA aims to bring significant improvement over simplex bolting design.
 
 As mentioned earlier, **Simplex Slots Bolt Arrangement** are single size slots or holes design at fix interval.
+![Simplex Slots Bolt Design (Source: Wiki Commons)](https://github.com/omytek/HMIBA_INFO/tree/main/assets/images/Simplex.png)
+
 Simplex slots design often tend to err on largest bolt size possible that reduce the risk of different assembly member's slotted holes not coinciding with each other. 
 
 Larger than necessary bolt size holes reduce the stiffness frame assembly.  
