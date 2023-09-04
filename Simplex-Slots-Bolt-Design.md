@@ -1,4 +1,4 @@
-Although prefab slots are widely use in industrial constructors, but majority of these permanent installation are **Simplex Slots Bolt Design** that are single size slots or holes design at fix interval. Warehouse rack storage solutions however have adopted various type of hybrid slots design whose fluid business nature requires quick deployment and customization to wide variety of warehouse spaces.
+Although prefab slots are widely use in industrial constructors, but majority of these permanent installation are **Simplex Slots Bolt Design** that are basically single size slots or holes design at fix interval. Warehouse rack storage solutions however have adopted various type of hybrid slots design whose fluid business nature demands quick deployment and customization to wide variety of warehouse spaces.
 
 Engineering conservativeness of relying on simplex bolting have hindered potential added values of prefab slotted holes method. HMIBA aims to bring significant improvement over simplex bolting design.
 
